@@ -26,7 +26,6 @@ int lastRelay2 = 0;
 
 void setup() {
   Serial.begin(115200);
-  delay(1000);
   
   Serial.println("\n=== IoT Device Starting ===");
 
@@ -167,7 +166,7 @@ void loop() {
   }
 
   /* ================== DELAY ================== */
-  Serial.println("\nWaiting 5 seconds...");
+  Serial.println("Harap tunggu, ada jeda koneksi");
   Serial.println("==================================");
-  delay(2000);
+  delay(1000);
 }
